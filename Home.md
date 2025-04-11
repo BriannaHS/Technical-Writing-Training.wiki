@@ -1,5 +1,8 @@
 # Heading 1
 
+<img width="88" alt="Pinterest logo" src="https://github.com/user-attachments/assets/23edd45a-c372-4083-83ca-c757744bbac3" />
+
+
 Here is my text. 
 
 | col1 | col2| col3 |
@@ -35,3 +38,5 @@ Here is my text.
 ##### Heading 5
 
 Welcome to the Technical-Writing-Training wiki!
+
+[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
